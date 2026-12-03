@@ -1,7 +1,5 @@
 # Teo the Apple Cat 🍎
 
-![Teo running in a red apple costume](teo.gif)
-
 Teo brings the apple cat meme to ChatGPT. He runs with a little paw shuffle, blinks, waves, jumps, and follows your cursor with his eyes.
 
 **[Download the sprite sheet for ChatGPT](https://raw.githubusercontent.com/julivesna13/teo-the-apple-cat/main/theo-spritesheet.png)** · [Get the animated avatar](teo.gif?raw=1) · [Watch the animation preview](preview.mp4)
